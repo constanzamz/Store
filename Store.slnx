@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="src/Store.Api/Store.Api.csproj" />
+  <Project Path="src/Store.Dto/Store.Dto.csproj" />
+  <Project Path="src/Store.Entities/Store.Entities.csproj" />
+  <Project Path="src/Store.Persistence/Store.Persistence.csproj" />
+  <Project Path="src/Store.Repositories/Store.Repositories.csproj" />
+  <Project Path="src/Store.Services/Store.Services.csproj" />
+</Solution>
